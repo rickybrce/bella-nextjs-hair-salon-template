@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "title": "Bella Hair Studio — Hair salon Zagreb",
+    "description": "A modern hair salon in the heart of Zagreb. Haircuts, colouring, balayage and hair care."
+  },
+  "general": {
+    "companyName": "Bella",
+    "companyTagline": "Hair Studio",
+    "open": "Open menu",
+    "close": "Close menu",
+    "backToTop": "Back to top",
+    "colorPicker": "Choose color",
+    "copyright": "Bella Hair Studio. All rights reserved."
+  },
+  "nav": [
+    { "title": "Services", "id": "services" },
+    { "title": "About", "id": "about" },
+    { "title": "Prices", "id": "prices" },
+    { "title": "Team", "id": "team" },
+    { "title": "Gallery", "id": "gallery" }
+  ],
+  "cta": { "title": "Book now", "url": "#booking" },
+  "hero": {
+    "eyebrow": "Hair salon · Zagreb",
+    "titleStart": "Your hair,",
+    "titleHighlight": "our art",
+    "description": "Haircuts, colour and hair care in a relaxed space, with stylists who actually listen to what you want.",
+    "primaryCta": { "title": "Book an appointment", "url": "#booking" },
+    "secondaryCta": { "title": "See prices", "url": "#prices" },
+    "image": "/images/hair-salon/hero.jpg",
+    "imageLabel": "Hero · 1920×1080",
+    "info": [
+      { "icon": "clock", "label": "Opening hours", "value": "Mon–Fri 8–20 · Sat 8–14" },
+      { "icon": "phone", "label": "Phone", "value": "+385 1 234 5678" },
+      { "icon": "map", "label": "Address", "value": "Ilica 25, Zagreb" }
+    ]
+  },
+  "services": {
+    "id": "services",
+    "eyebrow": "Our services",
+    "title": "Everything for your hair in one place",
+    "description": "From a classic cut to a complete makeover — we use professional products and the latest techniques.",
+    "items": [
+      { "title": "Cut & style", "description": "A cut tailored to your face shape and lifestyle.", "price": "from €25", "image": "/images/hair-salon/service-haircut.jpg", "imageLabel": "Service · 600×800" },
+      { "title": "Colour", "description": "Single-process colour, highlights and colour correction.", "price": "from €45", "image": "/images/hair-salon/service-colour.jpg", "imageLabel": "Service · 600×800" },
+      { "title": "Balayage", "description": "Natural, hand-painted colour blends for a sun-kissed look.", "price": "from €90", "image": "/images/hair-salon/service-balayage.jpg", "imageLabel": "Service · 600×800" },
+      { "title": "Care & treatments", "description": "Keratin treatments, masks and deep repair.", "price": "from €30", "image": "/images/hair-salon/service-care.jpg", "imageLabel": "Service · 600×800" }
+    ]
+  },
+  "about": {
+    "id": "about",
+    "eyebrow": "About us",
+    "title": "A salon that feels like home",
+    "paragraphs": [
+      "We opened Bella Hair Studio in 2010 with one idea: every client deserves time, attention and a result they love.",
+      "Our team trains regularly at seminars in Croatia and abroad, and we work exclusively with professional, vegan products."
+    ],
+    "signature": "Ana Horvat",
+    "signatureRole": "salon owner",
+    "badge": { "value": "15+", "label": "years" },
+    "image1": "/images/hair-salon/about-salon.jpg",
+    "image1Label": "About · 800×1000",
+    "image2": "/images/hair-salon/about-owner.jpg",
+    "image2Label": "About · 600×600",
+    "stats": [
+      { "value": "15+", "label": "years of experience" },
+      { "value": "5,000+", "label": "happy clients" },
+      { "value": "8", "label": "expert stylists" }
+    ]
+  },
+  "pricing": {
+    "id": "prices",
+    "eyebrow": "Price list",
+    "title": "Transparent prices",
+    "note": "The final price depends on hair length and thickness. For colour services we recommend a short consultation.",
+    "categories": [
+      {
+        "title": "Women",
+        "items": [
+          { "name": "Cut & blow-dry", "price": "€35" },
+          { "name": "Wash & blow-dry", "price": "€20" },
+          { "name": "Occasion styling", "price": "€45" },
+          { "name": "Fringe trim", "price": "€8" }
+        ]
+      },
+      {
+        "title": "Men",
+        "items": [
+          { "name": "Men's cut", "price": "€18" },
+          { "name": "Cut & beard", "price": "€25" },
+          { "name": "Beard trim", "price": "€12" },
+          { "name": "Kids' cut", "price": "€12" }
+        ]
+      },
+      {
+        "title": "Colour",
+        "items": [
+          { "name": "Root touch-up", "price": "€40" },
+          { "name": "Full colour", "price": "€55" },
+          { "name": "Highlights", "price": "from €60" },
+          { "name": "Balayage", "price": "from €90" }
+        ]
+      },
+      {
+        "title": "Care",
+        "items": [
+          { "name": "Keratin treatment", "price": "from €80" },
+          { "name": "Deep mask", "price": "€15" },
+          { "name": "Scalp massage", "price": "€10" },
+          { "name": "Olaplex treatment", "price": "€25" }
+        ]
+      }
+    ]
+  },
+  "team": {
+    "id": "team",
+    "eyebrow": "Our team",
+    "title": "Meet our stylists",
+    "members": [
+      { "name": "Ana Horvat", "role": "Owner & art director", "image": "/images/hair-salon/team-ana.jpg", "imageLabel": "Portrait · 600×800" },
+      { "name": "Petra Kovač", "role": "Colourist", "image": "/images/hair-salon/team-petra.jpg", "imageLabel": "Portrait · 600×800" },
+      { "name": "Marko Babić", "role": "Barber", "image": "/images/hair-salon/team-marko.jpg", "imageLabel": "Portrait · 600×800" },
+      { "name": "Ivana Marić", "role": "Stylist", "image": "/images/hair-salon/team-ivana.jpg", "imageLabel": "Portrait · 600×800" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Reviews",
+    "title": "What our clients say",
+    "items": [
+      { "quote": "Finally a salon where someone really listens. My balayage turned out exactly as I imagined.", "name": "Maja K.", "detail": "Balayage" },
+      { "quote": "Lovely atmosphere, coffee while you wait and a cut that keeps its shape for weeks. Recommended!", "name": "Luka P.", "detail": "Cut & beard" },
+      { "quote": "After the keratin treatment my hair is softer than ever. Petra is a wizard with colour.", "name": "Ivona S.", "detail": "Keratin treatment" }
+    ]
+  },
+  "gallery": {
+    "id": "gallery",
+    "eyebrow": "Gallery",
+    "title": "Our work",
+    "link": { "title": "Follow us on Instagram", "url": "#" },
+    "images": [
+      { "image": "/images/hair-salon/gallery-1.jpg", "imageLabel": "Gallery · 800×800" },
+      { "image": "/images/hair-salon/gallery-2.jpg", "imageLabel": "Gallery · 800×800" },
+      { "image": "/images/hair-salon/gallery-3.jpg", "imageLabel": "Gallery · 800×800" },
+      { "image": "/images/hair-salon/gallery-4.jpg", "imageLabel": "Gallery · 800×800" },
+      { "image": "/images/hair-salon/gallery-5.jpg", "imageLabel": "Gallery · 800×800" },
+      { "image": "/images/hair-salon/gallery-6.jpg", "imageLabel": "Gallery · 800×800" }
+    ]
+  },
+  "booking": {
+    "id": "booking",
+    "title": "Ready for a new look?",
+    "description": "Give us a call or send an enquiry — we'll get back to you with the first available slot.",
+    "phoneLabel": "Call us",
+    "cta": { "title": "Send enquiry", "url": "mailto:info@example.com" }
+  },
+  "footer": {
+    "description": "A modern hair salon in the heart of Zagreb. Cuts, colour and care with attention to detail.",
+    "hoursTitle": "Opening hours",
+    "hours": [
+      { "day": "Monday – Friday", "time": "08:00 – 20:00" },
+      { "day": "Saturday", "time": "08:00 – 14:00" },
+      { "day": "Sunday", "time": "Closed" }
+    ],
+    "contactTitle": "Contact",
+    "address": "Ilica 25, 10000 Zagreb",
+    "phone": "+385 1 234 5678",
+    "email": "info@example.com",
+    "navTitle": "Menu",
+    "social": [
+      { "name": "Instagram", "href": "#" },
+      { "name": "Facebook", "href": "#" },
+      { "name": "YouTube", "href": "#" }
+    ]
+  }
+}
