@@ -11,6 +11,7 @@ import SocialLinks from "@/template-kit/SocialIcons";
 import BackToTop from "@/template-kit/BackToTop";
 import CookiesCont from "@/template-kit/CooliesContainer";
 import { hairSalonPalettes } from "@/template-kit/palettes";
+import TemplateCredit from "@/template-kit/TemplateCredit";
 
 // Font is self-hosted via @fontsource (see globals.css .font-display-playfair)
 const display = { variable: "font-display-playfair" };
@@ -444,7 +445,7 @@ function Footer({ c }: { c: HairSalonContent }) {
       </div>
       <div className="border-t border-white/10">
         <p className="mx-auto max-w-[1920px] px-6 py-8 text-xs lg:px-8">
-          &copy; {year} {c.general.copyright}
+          &copy; {year} {c.general.copyright}<TemplateCredit />
         </p>
       </div>
     </footer>
